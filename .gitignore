@@ -1,0 +1,10 @@
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.wav
+*.srt
+*.vtt
+__pycache__/
+*.pyc
+.DS_Store
